@@ -2,10 +2,10 @@
 
 This notebook is for running [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) on Google CoLaboratory.
 
-
+<br />
 - [1. Setup | English](/ddPn08/automatic1111-colab/wiki/1.-Setup-|-EN)
 - [2. Launch preferences | English](/ddPn08/automatic1111-colab/wiki/2.-Launch-preferences-|-EN)
 
-
+<br />
 - [1. セットアップ | 日本語](/ddPn08/automatic1111-colab/wiki/1.-Setup-|-JP)
 - [2. 起動設定| 日本語](/ddPn08/automatic1111-colab/wiki/2.-Launch-preferences-|-JP)
