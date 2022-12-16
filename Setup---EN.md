@@ -15,7 +15,7 @@ You can change the `repository_url` to select another repository, or specify a s
 Usually, you do not need to make any changes.
 
 ## 1.2 Setup models
-StableDiffusionモデルのセットアップをします。
+Set up the StableDiffusion model.
 
 <details>
 <summary>
