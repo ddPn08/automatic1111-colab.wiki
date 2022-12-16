@@ -10,7 +10,7 @@
 <br />
 
 起動前に拡張機能をダウンロードします。`extensionis`に拡張機能のurlを`,`で区切って入力します。  
-`load_extensions_from_gdrive`が有効な場合、[セットアップ#googledriveを利用する](/ddPn08/automatic1111-colab/wiki/Setup---JP#googledriveを利用する)で指定した`extensions_file_path_gdrive`に拡張機能のリンクのリストが追記され、起動時にそちらから自動で読み込まれます。
+`load_extensions_from_gdrive`が有効な場合、[セットアップ#googledriveを利用する](/ddPn08/automatic1111-colab/wiki/Setup-|-JP#googledriveを利用する)で指定した`extensions_file_path_gdrive`に拡張機能のリンクのリストが追記され、起動時にそちらから自動で読み込まれます。
 
 ## コマンドライン引数
 起動時のコマンドライン引数を指定できます。  
