@@ -14,7 +14,7 @@ Screenshot
 You can change the `repository_url` to select another repository, or specify a specific branch or commit by specifying `webui_branch`.
 Usually, you do not need to make any changes.
 
-## 1.2 モデルのセットアップ
+## 1.2 Setup models
 StableDiffusionモデルのセットアップをします。
 
 <details>
