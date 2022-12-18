@@ -7,6 +7,7 @@ This notebook is for running [AUTOMATIC1111/stable-diffusion-webui](https://gith
 - [1. Setup | English](/ddPn08/automatic1111-colab/wiki/1.-Setup-|-EN)
 - [2. Launch preferences | English](/ddPn08/automatic1111-colab/wiki/2.-Launch-preferences-|-EN)
 - [3. Run | English](/ddPn08/automatic1111-colab/wiki/3.-Run-|-EN)
+- [Data directory | English](/ddPn08/automatic1111-colab/wiki/Data-directory-|-EN)
 
 <br />
 
