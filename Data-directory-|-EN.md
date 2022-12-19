@@ -13,7 +13,8 @@ If you do not use GoogleDrive, use `/content/data`; if you do, use `/content/dri
 ├── models
 │   ├── Stable-diffusion
 │   ├── VAE
-│   └── hypernetworks
+│   ├── hypernetworks
+│   └── others...
 ├── conda-env
 └── outputs
 ```
