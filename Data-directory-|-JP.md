@@ -13,7 +13,8 @@ GoogleDriveを使用しない場合は`/content/data`、使用する場合は`/c
 ├── models
 │   ├── Stable-diffusion
 │   ├── VAE
-│   └── hypernetworks
+│   ├── hypernetworks
+│   └── その他...
 ├── conda-env
 └── outputs
 ```
