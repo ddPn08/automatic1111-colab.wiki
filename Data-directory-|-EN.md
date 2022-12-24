@@ -31,7 +31,7 @@ AUTOMATIC1111 WebUI UI configuration file.
 ---
 
 ### models
-AUTOMATIC1111 Link to the WebUI models directory.
+Path to the models directory.
 https://github.com/AUTOMATIC1111/stable-diffusion-webui/tree/master/models
 
 #### Stable-diffusion
