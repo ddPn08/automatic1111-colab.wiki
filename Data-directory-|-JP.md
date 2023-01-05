@@ -8,12 +8,15 @@ GoogleDriveを使用しない場合は`/content/data`、使用する場合は`/c
 ```
 .
 ├── config
+│   ├── styles.csv
+│   ├── artists.csv
 │   ├── config.json
 │   └── ui-config.json
 ├── models
 │   ├── Stable-diffusion
 │   ├── VAE
 │   ├── hypernetworks
+│   ├── embeddings
 │   └── その他...
 ├── conda-env
 └── outputs
@@ -44,6 +47,11 @@ VAEファイルを配置する場所です。
 
 #### hypernetworks
 hypernetworkファイルを配置する場所です。
+<br />
+
+#### embeddings
+embeddingファイルを配置する場所です。  
+※`stable-diffusion-webui/embeddings`にリンクします。
 <br />
 
 ---
