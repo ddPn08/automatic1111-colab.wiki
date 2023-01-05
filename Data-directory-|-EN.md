@@ -8,13 +8,16 @@ If you do not use GoogleDrive, use `/content/data`; if you do, use `/content/dri
 ```
 .
 ├── config
+│   ├── styles.csv
+│   ├── artists.csv
 │   ├── config.json
 │   └── ui-config.json
 ├── models
 │   ├── Stable-diffusion
 │   ├── VAE
 │   ├── hypernetworks
-│   └── others...
+│   ├── embeddings
+│   └── その他...
 ├── conda-env
 └── outputs
 ```
@@ -44,6 +47,11 @@ This is where the VAE files are placed.
 
 #### hypernetworks
 This is where you put your hypernetwork files.
+<br />
+
+#### embeddings
+This is where you put your embedding files.  
+*The notebook links this directory with "stbale-diffusion-webui/embeddings".
 <br />
 
 ---
