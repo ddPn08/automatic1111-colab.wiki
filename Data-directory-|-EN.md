@@ -2,6 +2,8 @@
 This notebook uses a data directory with a specific structure to load models, store images, etc.
 If you do not use GoogleDrive, use `/content/data`; if you do, use `/content/drive/MyDrive/AI/automatic1111`.
 
+If you mount GoogleDrive, `data_dir` will be linked to `data_dir_gdrive`. Do not specify a folder in GoogleDrive for `data_dir`.
+
 <br />
 
 ## Directory structure
