@@ -2,6 +2,8 @@
 このノートブックは特定の構造をしたデータディレクトリを使用して、モデルのロードや画像の保存等を行います。
 GoogleDriveを使用しない場合は`/content/data`、使用する場合は`/content/drive/MyDrive/AI/automatic1111`を使用します。
 
+GoogleDriveをマウントした場合、`data_dir`に`data_dir_gdrive`がリンクされます。`data_dir`にGoogleDrive内のフォルダを指定しないでください。
+
 <br />
 
 ## ディレクトリ構造
