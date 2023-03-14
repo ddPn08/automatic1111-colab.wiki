@@ -18,6 +18,7 @@ If you mount GoogleDrive, `data_dir` will be linked to `data_dir_gdrive`. Do not
 │   ├── Stable-diffusion
 │   ├── VAE
 │   ├── hypernetworks
+│   ├── Lora
 │   ├── embeddings
 │   └── その他...
 ├── conda-env
@@ -49,6 +50,10 @@ This is where the VAE files are placed.
 
 #### hypernetworks
 This is where you put your hypernetwork files.
+<br />
+
+#### Lora
+This is where you put your lora files.
 <br />
 
 #### embeddings
