@@ -18,6 +18,7 @@ GoogleDriveをマウントした場合、`data_dir`に`data_dir_gdrive`がリン
 │   ├── Stable-diffusion
 │   ├── VAE
 │   ├── hypernetworks
+│   ├── Lora
 │   ├── embeddings
 │   └── その他...
 ├── conda-env
@@ -49,6 +50,10 @@ VAEファイルを配置する場所です。
 
 #### hypernetworks
 hypernetworkファイルを配置する場所です。
+<br />
+
+#### Lora
+loraファイルを配置する場所です。
 <br />
 
 #### embeddings
